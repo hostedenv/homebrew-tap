@@ -1,21 +1,7 @@
 # hostedenv/homebrew-tap
 
-Homebrew tap for the [HostedEnv CLI](https://github.com/hostedenv/cli.hostedenv.com).
+Homebrew tap reserved for the [HostedEnv CLI](https://github.com/hostedenv/cli.hostedenv.com).
 
-## Install
+Public `brew install` is **not available yet** while the CLI repository remains private.
 
-```bash
-brew install hostedenv/tap/hostedenv
-```
-
-Or:
-
-```bash
-brew tap hostedenv/tap
-brew install hostedenv
-```
-
-## Links
-
-- CLI source: https://github.com/hostedenv/cli.hostedenv.com
-- Product: https://hostedenv.com
+Install from source or from GitHub Releases with authenticated access instead.
